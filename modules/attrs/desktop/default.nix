@@ -1,9 +1,10 @@
-{ moduleWithSystem, self, ... }: {
+{ self, moduleWithSystem, ... }: {
   flake.nixosModules.desktop = moduleWithSystem (
-    { pkgs, ... }: {
+    { ... }: {
       imports = with self.nixosModules; [
         core
-        fish
+        greetd
+        hypr
       ];
     }
   );

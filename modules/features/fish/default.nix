@@ -4,7 +4,9 @@
       config = {
         programs.fish = {
           enable = true;
+          package = self'.packages.fish;
         };
+        users.defaultUserShell = self'.packages.fish;
       };
     }
   );

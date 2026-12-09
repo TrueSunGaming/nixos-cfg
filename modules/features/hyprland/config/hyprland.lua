@@ -1,0 +1,2 @@
+require("nixInfo")
+require("./modules/*")

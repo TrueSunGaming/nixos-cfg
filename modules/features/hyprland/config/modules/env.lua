@@ -1,0 +1,3 @@
+hl.env("XCURSOR_SIZE", "20")
+hl.env("HYPRCURSOR_SIZE", "20")
+hl.env("WEBKIT_DISABLE_COMPOSITING_MODE", "1")

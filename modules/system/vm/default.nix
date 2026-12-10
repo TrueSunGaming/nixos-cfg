@@ -9,5 +9,6 @@
       };
       vmVariantWithBootLoader = vmVariant;
     };
+    services.qemuGuest.enable = true;
   };
 }

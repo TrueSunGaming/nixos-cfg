@@ -2,6 +2,7 @@
   flake.nixosModules.core = { ... }: {
     imports = with self.nixosModules; [
       bootloader
+      clock
       overlays
       user
     ];

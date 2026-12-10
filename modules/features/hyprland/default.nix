@@ -29,26 +29,20 @@
       nixData =
         with pkgs;
         with self'.packages;
+        let
+          usedApps = config.usedApps;
+        in
         rec {
-          inherit (config.usedApps)
-            browser
-            hyprctl
-            launcher
-            sleep
-            terminal
-            wallpaper
-            ;
-
           autostart = [
-            "${wallpaper}"
+            "${usedApps.wallpaper}"
             "${lib.getExe kiri-shell}"
             "${lib.getExe waypaper} --restore"
-            "${sleep} 1 && ${hyprctl} reload"
+            "${usedApps.sleep} 1 && ${usedApps.hyprctl} reload"
           ];
         };
 
       nixInfoDir = pkgs.writeTextDir "nix-info.lua" ''
-        return ${lib.generators.toLua { } nixData}
+        return ${lib.generators.toLua { } (config.usedApps // nixData)}
       '';
     in
     {

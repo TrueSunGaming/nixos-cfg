@@ -13,7 +13,6 @@
           with self'.packages;
           [
             helium
-            hyprland
             kiri-shell
             kitty
             awww

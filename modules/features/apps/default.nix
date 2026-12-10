@@ -1,4 +1,27 @@
-{ lib, flake-parts-lib, ... }: {
+{
+  lib,
+  flake-parts-lib,
+  moduleWithSystem,
+  ...
+}:
+{
+  config.flake.nixosModules.apps = moduleWithSystem (
+    { pkgs, self', ... }: {
+      config = {
+        environment.systemPackages =
+          with pkgs;
+          with self'.packages;
+          [
+            helium
+            hyprland
+            kiri-shell
+            kitty
+            awww
+            opencode
+          ];
+      };
+    }
+  );
   options.perSystem = flake-parts-lib.mkPerSystemOption (
     { lib, ... }: {
       options.usedApps = lib.mkOption {

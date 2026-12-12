@@ -1,4 +1,9 @@
-mainMod = "SUPER"
+mainMod = nixSettings.input.mainMod or "SUPER"
+
+hl.notification.create({
+	text = mainMod,
+	timeout = 5000
+});
 
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(screenshot .. " -m window"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd(screenshot .. " -m region"))

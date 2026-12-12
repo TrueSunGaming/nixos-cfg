@@ -10,5 +10,6 @@
       vmVariantWithBootLoader = vmVariant;
     };
     services.qemuGuest.enable = true;
+    settings.input.mainMod = "ALT";
   };
 }

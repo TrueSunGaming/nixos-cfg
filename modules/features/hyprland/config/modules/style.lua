@@ -6,7 +6,7 @@ hl.config({
 		border_size = 1,
 
 		col = {
-			active_border = "rgba(38bcb8ee)",
+			active_border = nixSettings.style.accentColor .. "ee",
 			inactive_border = "rgba(7f7f7f44)",
 		},
 

@@ -1,4 +1,5 @@
 nixInfo = require("nix-info")
+nixSettings = require("nix-settings")
 
 autostart = nixInfo.autostart or {}
 

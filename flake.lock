@@ -96,11 +96,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796771831,
-        "narHash": "sha256-wUZ/+u6gZ4UNh/j13dpVddadzVEsWMbkIeXqtG1jIlI=",
+        "lastModified": 1797222850,
+        "narHash": "sha256-Jzb4VjlIpxItXw+d/82NX+rGq0niUIQvzhnqSXEXGRs=",
         "owner": "TrueSunGaming",
         "repo": "kiri-shell",
-        "rev": "092148bace0d3e6496c5479b3711614b165a5fa6",
+        "rev": "356a6e6e571ff3905fa870781c920a99f62a0244",
         "type": "github"
       },
       "original": {
